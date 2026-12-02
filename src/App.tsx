@@ -4,6 +4,7 @@ import DeviceEmulator from "./DeviceEmulator";
 import type { Platform } from "./devices";
 import apple from "./assets/apple-logo.png";
 import android from "./assets/android.png";
+import favicon from "./assets/favicon.png";
 
 const LABEL: Record<Platform, string> = { ios: "iPhone", android: "Android" };
 const LOGO: Record<Platform, string> = { ios: apple, android };
@@ -58,7 +59,7 @@ export default function App() {
           </button>
         </div>
       </header>
-      <main className="workspace flex min-h-0 flex-1 snap-x snap-mandatory overflow-x-auto md:overflow-x-hidden">
+      <main className="workspace relative flex min-h-0 flex-1 snap-x snap-mandatory overflow-x-auto md:overflow-x-hidden">
         {list.length === 0 && (
           <p className="m-auto text-sm text-neutral-500">
             Both devices are hidden. Use the toolbar to show one.
@@ -72,6 +73,18 @@ export default function App() {
             <DeviceEmulator platform={p} refreshSignal={signal} />
           </div>
         ))}
+        {shown.ios && shown.android && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute left-1/2 top-1/2 z-20 hidden -translate-x-1/2 -translate-y-1/2 lg:block"
+          >
+            <img
+              src={favicon}
+              alt=""
+              className="h-32 w-32 rounded-2xl object-cover drop-shadow-lg"
+            />
+          </div>
+        )}
       </main>
     </div>
   );
