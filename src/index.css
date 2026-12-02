@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body, #root { height: 100%; }
+body { margin: 0; background: #efedf6; color: #1d2024; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+.workspace { background-color: #efedf6; background-image: radial-gradient(#d8d2e6 1px, transparent 1px); background-size: 20px 20px; scrollbar-width: none; }
+.workspace::-webkit-scrollbar { display: none; }
+
+.clay-panel {
+  border: 1px solid #c9c1b7;
+  background: linear-gradient(145deg, #f2efeb, #e7e2dc);
+  box-shadow: 5px 5px 12px rgba(128, 116, 102, 0.2), -4px -4px 10px #f8f6f2;
+}
+
+.clay-raised {
+  border: 1px solid #c7beb3;
+  background: linear-gradient(145deg, #f3f0eb, #e6e1da);
+  box-shadow: 3px 3px 6px rgba(128, 116, 102, 0.2), -3px -3px 6px #f8f6f2;
+}
+
+.clay-raised:hover {
+  border-color: #a99f93;
+  background: linear-gradient(145deg, #eeeae4, #e2ddd6);
+}
+
+.clay-raised:focus-visible,
+.clay-primary:focus-visible {
+  outline: 2px solid #3978ed;
+  outline-offset: 2px;
+}
+
+.clay-inset {
+  border: 1px solid #bdb5ab;
+  background: #ebe7e1;
+  box-shadow: inset 2px 2px 4px rgba(128, 116, 102, 0.22), inset -2px -2px 4px #f7f4ef;
+}
+
+.clay-primary {
+  border: 1px solid #2d65c8;
+  background: linear-gradient(145deg, #6492e8, #326edc);
+  box-shadow: 3px 3px 7px rgba(93, 111, 143, 0.28), -3px -3px 7px #f8f6f2;
+}
+
+.clay-primary:hover {
+  filter: brightness(1.05);
+}
+
+.clay-panel-ios {
+  border-color: #d7aab8;
+  background: linear-gradient(145deg, #fff0f3, #f5dfe6);
+  box-shadow: 5px 5px 12px rgba(153, 93, 112, 0.2), -4px -4px 10px #fff8f8;
+}
+
+.clay-panel-android {
+  border-color: #9dc8b2;
+  background: linear-gradient(145deg, #effaf3, #dcefe4);
+  box-shadow: 5px 5px 12px rgba(67, 117, 91, 0.2), -4px -4px 10px #f7fff9;
+}
+
+.clay-raised.clay-platform-ios {
+  border-color: #d3a3b0;
+  background: linear-gradient(145deg, #fff1f4, #f2dce3);
+}
+
+.clay-raised.clay-platform-ios:hover {
+  border-color: #bb8191;
+  background: linear-gradient(145deg, #fbe5eb, #efd2dc);
+}
+
+.clay-raised.clay-platform-android {
+  border-color: #9fc2ad;
+  background: linear-gradient(145deg, #f0faf3, #dceee3);
+}
+
+.clay-raised.clay-platform-android:hover {
+  border-color: #7da88f;
+  background: linear-gradient(145deg, #e4f4e9, #d0e8da);
+}
+
+.clay-raised.clay-active-ios,
+.clay-active-ios:hover {
+  border-color: #c16f88;
+  background: linear-gradient(145deg, #f7d8e1, #edc3d0);
+  box-shadow: inset 1px 1px 3px #d5a3b1, inset -1px -1px 3px #fff0f3;
+}
+
+.clay-raised.clay-active-android,
+.clay-active-android:hover {
+  border-color: #6fa184;
+  background: linear-gradient(145deg, #d7eddf, #c2e2cf);
+  box-shadow: inset 1px 1px 3px #a8c9b4, inset -1px -1px 3px #f0faf3;
+}
+
+.clay-inset.clay-field-ios {
+  border-color: #d2a3af;
+  background: #f9e9ed;
+  box-shadow: inset 2px 2px 4px rgba(153, 93, 112, 0.2), inset -2px -2px 4px #fff4f6;
+}
+
+.clay-inset.clay-field-android {
+  border-color: #9dbdaa;
+  background: #e9f5ed;
+  box-shadow: inset 2px 2px 4px rgba(67, 117, 91, 0.2), inset -2px -2px 4px #f6fff8;
+}
+
+.clay-primary.clay-primary-ios {
+  border-color: #a93657;
+  background: linear-gradient(145deg, #d75f7e, #b83e60);
+  box-shadow: 3px 3px 7px rgba(153, 93, 112, 0.28), -3px -3px 7px #fff8f8;
+}
+
+.clay-primary.clay-primary-android {
+  border-color: #176f50;
+  background: linear-gradient(145deg, #36a77d, #197b5c);
+  box-shadow: 3px 3px 7px rgba(67, 117, 91, 0.28), -3px -3px 7px #f7fff9;
+}
+
+.clay-option-ios {
+  border: 1px solid #d5a2b0;
+  background: #f8e1e7;
+  color: #78364a;
+}
+
+.clay-option-android {
+  border: 1px solid #9fc4af;
+  background: #e0f1e6;
+  color: #285d46;
+}
